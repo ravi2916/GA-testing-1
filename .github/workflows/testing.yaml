@@ -11,4 +11,4 @@ jobs:
              run: echo "github action testing"
 
              -name: display the date
-              run : date
+              run: date
